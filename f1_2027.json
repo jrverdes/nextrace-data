@@ -2,7 +2,7 @@
   {
     "temporada": 2027,
     "nombre_evento": "F1: Sprint Bahréin",
-    "hora_carrera_utc": "2027-03-13T14:00:00Z",
+    "hora_carrera_utc": "2027-03-13T12:00:00Z",
     "circuito_nombre": "Bahrain International Circuit",
     "circuito_ubicacion": "Sakhir, Bahréin",
     "circuito_tipo": "Circuito permanente",
@@ -26,7 +26,7 @@
   {
     "temporada": 2027,
     "nombre_evento": "F1: GP Arabia Saudí",
-    "hora_carrera_utc": "2027-03-21T17:00:00Z",
+    "hora_carrera_utc": "2027-03-21T18:00:00Z",
     "circuito_nombre": "Jeddah Corniche Circuit",
     "circuito_ubicacion": "Jeddah, Arabia Saudí",
     "circuito_tipo": "Circuito urbano",
@@ -58,7 +58,7 @@
   {
     "temporada": 2027,
     "nombre_evento": "F1: Sprint Japón",
-    "hora_carrera_utc": "2027-04-10T03:00:00Z",
+    "hora_carrera_utc": "2027-04-10T02:00:00Z",
     "circuito_nombre": "Suzuka International Racing Course",
     "circuito_ubicacion": "Suzuka, Japón",
     "circuito_tipo": "Circuito permanente",
@@ -70,7 +70,7 @@
   {
     "temporada": 2027,
     "nombre_evento": "F1: GP Japón",
-    "hora_carrera_utc": "2027-04-11T05:00:00Z",
+    "hora_carrera_utc": "2027-04-11T06:00:00Z",
     "circuito_nombre": "Suzuka International Racing Course",
     "circuito_ubicacion": "Suzuka, Japón",
     "circuito_tipo": "Circuito permanente",
@@ -115,7 +115,7 @@
   {
     "temporada": 2027,
     "nombre_evento": "F1: GP Canadá",
-    "hora_carrera_utc": "2027-05-23T20:00:00Z",
+    "hora_carrera_utc": "2027-05-23T19:00:00Z",
     "circuito_nombre": "Circuit Gilles Villeneuve",
     "circuito_ubicacion": "Montreal, Canadá",
     "circuito_tipo": "Circuito semipermanente",
@@ -257,7 +257,7 @@
   {
     "temporada": 2027,
     "nombre_evento": "F1: GP Azerbaiyán",
-    "hora_carrera_utc": "2027-09-25T11:00:00Z",
+    "hora_carrera_utc": "2027-09-26T11:00:00Z",
     "circuito_nombre": "Baku City Circuit",
     "circuito_ubicacion": "Bakú, Azerbaiyán",
     "circuito_tipo": "Circuito urbano",
@@ -316,7 +316,7 @@
   {
     "temporada": 2027,
     "nombre_evento": "F1: Sprint Brasil",
-    "hora_carrera_utc": "2027-11-06T15:00:00Z",
+    "hora_carrera_utc": "2027-11-06T14:00:00Z",
     "circuito_nombre": "Interlagos",
     "circuito_ubicacion": "São Paulo, Brasil",
     "circuito_tipo": "Circuito permanente",
@@ -370,7 +370,7 @@
   {
     "temporada": 2027,
     "nombre_evento": "F1: Sprint Abu Dhabi",
-    "hora_carrera_utc": "2027-12-11T13:00:00Z",
+    "hora_carrera_utc": "2027-12-11T10:00:00Z",
     "circuito_nombre": "Yas Marina Circuit",
     "circuito_ubicacion": "Abu Dhabi, EAU",
     "circuito_tipo": "Circuito permanente",
